@@ -1,0 +1,20 @@
+body{
+    background-color: rgba(245, 245, 245, 0.616);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} 
+/*MAIN*/
+main{
+    display: flex;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+/*titulo*/
+.titles{ 
+    font-style: italic;
+    padding: 80px;
+}
+/*input*/
+
+
